@@ -304,8 +304,8 @@ export const textos = {
     texto:
       "A BRAVO parte de uma cartela curta de cores e de modelagens que não dependem de estação. Cada peça nova precisa funcionar com as que você já tem.",
     botao: "Conhecer a marca",
-    imagem: "/fotos/institucional.jpg",
-    descricaoImagem: "Duas mulheres com trench coats bege",
+    imagem: "/fotos/manuella.jpg",
+    descricaoImagem: "Manuella Bravo sorrindo sobre o ombro, com blusa branca",
   },
   sobre: {
     titulo: "Roupas para ficar no armário",

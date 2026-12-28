@@ -54,9 +54,9 @@ export default function Inicio() {
         </ul>
       </section>
 
-      <section className="revelar mx-3 mt-24 grid gap-3 rounded-[2.5rem] bg-cafe p-3 text-white md:grid-cols-2 lg:mt-32 lg:rounded-[3.5rem]">
-        <div className="relative aspect-4/3 overflow-hidden rounded-[2rem] md:aspect-auto md:min-h-[36rem] lg:rounded-[2.75rem]">
-          <Image src={institucional.imagem} alt={institucional.descricaoImagem} fill sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
+      <section className="revelar mx-3 mt-24 grid gap-3 rounded-[2.5rem] bg-cafe p-3 text-white md:grid-cols-[2fr_3fr] lg:mt-32 lg:rounded-[3.5rem]">
+        <div className="relative aspect-4/5 overflow-hidden rounded-[2rem] md:aspect-auto md:min-h-[36rem] lg:min-h-[46rem] lg:rounded-[2.75rem]">
+          <Image src={institucional.imagem} alt={institucional.descricaoImagem} fill sizes="(min-width: 768px) 40vw, 100vw" className="object-cover object-[50%_5%]" />
         </div>
         <div className="flex flex-col items-start justify-center px-4 py-10 sm:px-8 lg:px-16">
           <h2 className="text-4xl leading-[1.05] tracking-[-0.01em] text-white lg:text-6xl">{institucional.titulo}</h2>
