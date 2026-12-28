@@ -10,13 +10,19 @@ export type Politica = {
 
 export const atualizadoEm = "28 de dezembro de 2026";
 
+/** Sem os dados da empresa, identifica a loja pela marca e pela proprietária. */
+export const temDadosDaEmpresa = Boolean(loja.razaoSocial && loja.cnpj && loja.endereco);
+const responsavel = temDadosDaEmpresa
+  ? `${loja.razaoSocial}, CNPJ ${loja.cnpj}, com endereço em ${loja.endereco}`
+  : `${loja.nome}, de ${loja.proprietaria}`;
+
 const contato = `Fale conosco pelo WhatsApp ${loja.whatsappVisivel} ou pelo e-mail ${loja.email}.`;
 
 export const privacidade: Politica = {
   titulo: "Política de Privacidade",
   resumo: "Quais dados usamos, por quê, e como você exerce seus direitos pela LGPD (Lei nº 13.709/2018).",
   secoes: [
-    { titulo: "Quem é responsável pelos dados", texto: [`${loja.razaoSocial}, CNPJ ${loja.cnpj}, com endereço em ${loja.endereco}, é a controladora dos dados tratados neste site.`, contato] },
+    { titulo: "Quem é responsável pelos dados", texto: [`${responsavel}, é a controladora dos dados tratados neste site.`, contato] },
     {
       titulo: "Dados que tratamos",
       texto: [
@@ -64,7 +70,7 @@ export const termos: Politica = {
   titulo: "Termos de Uso",
   resumo: "As condições para navegar e fazer pedidos na BRAVO.",
   secoes: [
-    { titulo: "Sobre o site", texto: [`Este site é mantido por ${loja.razaoSocial}, CNPJ ${loja.cnpj}. Ele apresenta nossos produtos e ajuda você a montar um pedido.`] },
+    { titulo: "Sobre o site", texto: [`Este site é mantido por ${responsavel}. Ele apresenta nossos produtos e ajuda você a montar um pedido.`] },
     { titulo: "Como funciona o pedido", texto: ["O site não processa pagamentos. Ao finalizar, você envia um resumo da sacola pelo WhatsApp. A compra só é concluída depois que confirmarmos disponibilidade, frete, prazo e forma de pagamento."] },
     { titulo: "Preços e imagens", texto: ["Os preços estão em reais e não incluem frete. As cores podem variar um pouco conforme a tela. A oferta segue o Código de Defesa do Consumidor."] },
     { titulo: "Uso do conteúdo", texto: ["A marca, os textos e as imagens não podem ser copiados para uso comercial sem autorização dos respectivos titulares."] },

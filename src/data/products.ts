@@ -32,10 +32,11 @@ export const loja = {
   instagram: "", // ex.: "https://www.instagram.com/suamarca"
   tiktok: "",
 
-  // Aparecem no rodapé e nas políticas. TROCAR antes de publicar.
-  razaoSocial: "[RAZÃO SOCIAL]",
-  cnpj: "[CNPJ]",
-  endereco: "[ENDEREÇO COMPLETO]",
+  // Aparecem no rodapé e nas políticas quando os três estiverem preenchidos.
+  // PREENCHER antes de começar a vender.
+  razaoSocial: "",
+  cnpj: "",
+  endereco: "",
 };
 
 /* ---------- 2. CATEGORIAS ----------------------------------------------- */

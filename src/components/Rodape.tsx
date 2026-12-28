@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { temDadosDaEmpresa } from "@/data/policies";
 import { loja } from "@/data/products";
 import { BotaoPreferencias } from "./Cookies";
 import { linkWhatsApp } from "@/lib/formato";
@@ -65,7 +66,7 @@ export function Rodape() {
         </ul>
         <div className="flex flex-col gap-1 border-t border-linha py-6 text-suave sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
           <p>© BRAVO — Todos os direitos reservados</p>
-          <p>{loja.razaoSocial}, CNPJ {loja.cnpj}</p>
+          {temDadosDaEmpresa && <p>{loja.razaoSocial}, CNPJ {loja.cnpj}</p>}
           <a
             href="https://paivast.com.br/"
             target="_blank"
